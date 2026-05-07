@@ -1,0 +1,18 @@
+{
+  "client": "test-client",
+  "agent": "email",
+  "run_id": "20260507_045526",
+  "metrics": {
+    "total_subscribers": 11808,
+    "active": 6651,
+    "at_risk": 1605,
+    "cold": 3552,
+    "open_rate": 20.4,
+    "click_rate": 2.8,
+    "unsubscribe_rate": 0.47,
+    "list_growth_weekly": 83,
+    "last_campaign_sent": "2026-05-06"
+  },
+  "alerts": [],
+  "timestamp": "2026-05-07T04:55:26.317987Z"
+}

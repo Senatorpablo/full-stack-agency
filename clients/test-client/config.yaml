@@ -1,0 +1,45 @@
+# Test Client — Demo Corp
+# Replace with real data when onboarding actual clients
+
+name: "Demo Corp"
+website: "https://democorp.example.com"
+industry: "SaaS / B2B"
+
+gsc:
+  property: "https://democorp.example.com/"
+
+ga4:
+  property_id: "123456789"
+
+google_ads:
+  customer_id: "123-456-7890"
+
+meta_ads:
+  ad_account_id: "act_123456789"
+  instagram_id: "123456789"
+  facebook_page_id: "123456789"
+
+microsoft_ads:
+  account_id: "123456789"
+  customer_id: "123456789"
+
+email:
+  kit_api_key_env: "DEMO_CORP_KIT_KEY"
+  beehiv_api_key_env: "DEMO_CORP_BEEHIIV_KEY"
+  beehiv_publication_id: "pub_123456789"
+
+social:
+  postoiz_api_key_env: "DEMO_CORP_POSTIZ_KEY"
+  meta_access_token_env: "DEMO_CORP_META_TOKEN"
+
+targets:
+  cpa: 50
+  roas: 3.0
+  organic_traffic_growth: 20  # % monthly
+  email_open_rate: 25
+  social_growth: 10  # % monthly
+
+brand:
+  voice: "Professional, authoritative, helpful"
+  colors: ["#1a1a2e", "#e94560", "#0f3460"]
+  logo: "brand/demo-corp-logo.png"

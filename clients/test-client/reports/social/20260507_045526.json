@@ -1,0 +1,36 @@
+{
+  "client": "test-client",
+  "agent": "social",
+  "run_id": "20260507_045526",
+  "metrics": {
+    "total_followers": 4195,
+    "total_reach": 5110,
+    "platforms": {
+      "instagram": {
+        "followers": 2552,
+        "posts_this_week": 12,
+        "engagement_rate": 5.21,
+        "reach": 2280
+      },
+      "facebook": {
+        "followers": 693,
+        "posts_this_week": 4,
+        "engagement_rate": 2.14,
+        "reach": 1306
+      },
+      "linkedin": {
+        "followers": 950,
+        "posts_this_week": 13,
+        "engagement_rate": 1.45,
+        "reach": 1524
+      }
+    }
+  },
+  "alerts": [
+    {
+      "severity": "warn",
+      "message": "linkedin engagement 1.45% \u2014 below threshold"
+    }
+  ],
+  "timestamp": "2026-05-07T04:55:26.295026Z"
+}

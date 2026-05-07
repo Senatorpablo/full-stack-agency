@@ -1,0 +1,49 @@
+{
+  "generated_at": "2026-05-07T04:55:49.999976Z",
+  "clients": {
+    "test-client": {
+      "slug": "test-client",
+      "alerts": [
+        {
+          "agent": "social",
+          "severity": "warn",
+          "message": "linkedin engagement 1.45% \u2014 below threshold"
+        }
+      ],
+      "seo": {
+        "traffic": 2283,
+        "position": 14.9
+      },
+      "ads": {
+        "spend": 86,
+        "conversions": 8,
+        "cpa": 10.75
+      },
+      "social": {
+        "followers": 4195,
+        "reach": 5110
+      },
+      "email": {
+        "subscribers": 11808,
+        "open_rate": 20.4,
+        "click_rate": 2.8
+      }
+    }
+  },
+  "agency_summary": {
+    "total_clients": 1,
+    "total_organic_traffic": 2283,
+    "total_ad_spend": 86,
+    "total_conversions": 8,
+    "total_followers": 4195,
+    "total_subscribers": 11808,
+    "alerts": [
+      {
+        "client": "test-client",
+        "agent": "social",
+        "severity": "warn",
+        "message": "linkedin engagement 1.45% \u2014 below threshold"
+      }
+    ]
+  }
+}

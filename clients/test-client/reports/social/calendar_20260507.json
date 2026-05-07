@@ -1,0 +1,82 @@
+[
+  {
+    "day": "Mon",
+    "slot": "morning",
+    "platform": "instagram",
+    "topic": "Behind the scenes",
+    "status": "draft",
+    "scheduled_for": "2026-05-12T09:00:00Z"
+  },
+  {
+    "day": "Mon",
+    "slot": "afternoon",
+    "platform": "instagram",
+    "topic": "Client success story",
+    "status": "draft",
+    "scheduled_for": "2026-05-12T14:00:00Z"
+  },
+  {
+    "day": "Tue",
+    "slot": "morning",
+    "platform": "facebook",
+    "topic": "Industry tip",
+    "status": "draft",
+    "scheduled_for": "2026-05-13T09:00:00Z"
+  },
+  {
+    "day": "Tue",
+    "slot": "afternoon",
+    "platform": "linkedin",
+    "topic": "Product spotlight",
+    "status": "draft",
+    "scheduled_for": "2026-05-13T14:00:00Z"
+  },
+  {
+    "day": "Wed",
+    "slot": "morning",
+    "platform": "instagram",
+    "topic": "Team highlight",
+    "status": "draft",
+    "scheduled_for": "2026-05-14T09:00:00Z"
+  },
+  {
+    "day": "Wed",
+    "slot": "afternoon",
+    "platform": "facebook",
+    "topic": "Educational post",
+    "status": "draft",
+    "scheduled_for": "2026-05-14T14:00:00Z"
+  },
+  {
+    "day": "Thu",
+    "slot": "morning",
+    "platform": "linkedin",
+    "topic": "Poll / engagement",
+    "status": "draft",
+    "scheduled_for": "2026-05-15T09:00:00Z"
+  },
+  {
+    "day": "Thu",
+    "slot": "afternoon",
+    "platform": "linkedin",
+    "topic": "User-generated content",
+    "status": "draft",
+    "scheduled_for": "2026-05-15T14:00:00Z"
+  },
+  {
+    "day": "Fri",
+    "slot": "morning",
+    "platform": "instagram",
+    "topic": "Special offer tease",
+    "status": "draft",
+    "scheduled_for": "2026-05-16T09:00:00Z"
+  },
+  {
+    "day": "Fri",
+    "slot": "afternoon",
+    "platform": "instagram",
+    "topic": "Blog promo",
+    "status": "draft",
+    "scheduled_for": "2026-05-16T14:00:00Z"
+  }
+]
