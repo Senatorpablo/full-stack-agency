@@ -1,0 +1,13 @@
+{
+  "client": "test-client",
+  "agent": "seo",
+  "run_id": "20260507_050057",
+  "metrics": {
+    "organic_traffic": 3105,
+    "avg_position": 13.2,
+    "indexed_pages": 356,
+    "top_keywords": 3
+  },
+  "alerts": [],
+  "timestamp": "2026-05-07T05:00:57.297247Z"
+}

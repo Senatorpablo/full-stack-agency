@@ -1,0 +1,31 @@
+{
+  "client": "test-client",
+  "agent": "social",
+  "run_id": "20260507_080558",
+  "metrics": {
+    "total_followers": 8524,
+    "total_reach": 13212,
+    "platforms": {
+      "instagram": {
+        "followers": 4452,
+        "posts_this_week": 5,
+        "engagement_rate": 1.93,
+        "reach": 6364
+      },
+      "facebook": {
+        "followers": 2031,
+        "posts_this_week": 14,
+        "engagement_rate": 7.72,
+        "reach": 4454
+      },
+      "linkedin": {
+        "followers": 2041,
+        "posts_this_week": 6,
+        "engagement_rate": 5.75,
+        "reach": 2394
+      }
+    }
+  },
+  "alerts": [],
+  "timestamp": "2026-05-07T08:05:58.817675Z"
+}

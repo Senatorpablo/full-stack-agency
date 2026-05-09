@@ -1,0 +1,36 @@
+{
+  "generated_at": "2026-05-07T17:05:42.467698Z",
+  "clients": {
+    "test-client": {
+      "slug": "test-client",
+      "alerts": [],
+      "seo": {
+        "traffic": 3105,
+        "position": 13.2
+      },
+      "ads": {
+        "spend": 118,
+        "conversions": 9,
+        "cpa": 13.11
+      },
+      "social": {
+        "followers": 8524,
+        "reach": 13212
+      },
+      "email": {
+        "subscribers": 7748,
+        "open_rate": 32.1,
+        "click_rate": 2.9
+      }
+    }
+  },
+  "agency_summary": {
+    "total_clients": 1,
+    "total_organic_traffic": 3105,
+    "total_ad_spend": 118,
+    "total_conversions": 9,
+    "total_followers": 8524,
+    "total_subscribers": 7748,
+    "alerts": []
+  }
+}

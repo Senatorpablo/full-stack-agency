@@ -1,0 +1,14 @@
+{
+  "client": "test-client",
+  "agent": "ads",
+  "run_id": "20260507_070149",
+  "metrics": {
+    "total_spend": 63,
+    "total_conversions": 3,
+    "cpa": 21.0,
+    "google_spend": 57,
+    "microsoft_spend": 6
+  },
+  "alerts": [],
+  "timestamp": "2026-05-07T07:01:49.602875Z"
+}

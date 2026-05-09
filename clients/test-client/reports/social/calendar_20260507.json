@@ -2,7 +2,7 @@
   {
     "day": "Mon",
     "slot": "morning",
-    "platform": "instagram",
+    "platform": "linkedin",
     "topic": "Behind the scenes",
     "status": "draft",
     "scheduled_for": "2026-05-12T09:00:00Z"
@@ -10,7 +10,7 @@
   {
     "day": "Mon",
     "slot": "afternoon",
-    "platform": "instagram",
+    "platform": "facebook",
     "topic": "Client success story",
     "status": "draft",
     "scheduled_for": "2026-05-12T14:00:00Z"
@@ -18,7 +18,7 @@
   {
     "day": "Tue",
     "slot": "morning",
-    "platform": "facebook",
+    "platform": "linkedin",
     "topic": "Industry tip",
     "status": "draft",
     "scheduled_for": "2026-05-13T09:00:00Z"
@@ -26,7 +26,7 @@
   {
     "day": "Tue",
     "slot": "afternoon",
-    "platform": "linkedin",
+    "platform": "instagram",
     "topic": "Product spotlight",
     "status": "draft",
     "scheduled_for": "2026-05-13T14:00:00Z"
@@ -34,7 +34,7 @@
   {
     "day": "Wed",
     "slot": "morning",
-    "platform": "instagram",
+    "platform": "facebook",
     "topic": "Team highlight",
     "status": "draft",
     "scheduled_for": "2026-05-14T09:00:00Z"
@@ -42,7 +42,7 @@
   {
     "day": "Wed",
     "slot": "afternoon",
-    "platform": "facebook",
+    "platform": "linkedin",
     "topic": "Educational post",
     "status": "draft",
     "scheduled_for": "2026-05-14T14:00:00Z"
@@ -50,7 +50,7 @@
   {
     "day": "Thu",
     "slot": "morning",
-    "platform": "linkedin",
+    "platform": "facebook",
     "topic": "Poll / engagement",
     "status": "draft",
     "scheduled_for": "2026-05-15T09:00:00Z"
@@ -66,7 +66,7 @@
   {
     "day": "Fri",
     "slot": "morning",
-    "platform": "instagram",
+    "platform": "facebook",
     "topic": "Special offer tease",
     "status": "draft",
     "scheduled_for": "2026-05-16T09:00:00Z"
